@@ -1,6 +1,11 @@
 # Smart-Contract :bookmark_tabs: 
 
-In this page we will explain the `ItemBlocks` smart-contract. Give a brief review of smart-contract structure and lead the reader to smart-smart contract for function documentation.
+On this page we will explain the `ItemBlocks` smart-contract. Give a brief review of smart-contract structure and lead the reader to smart-smart contract for function documentation.
+
+## Dependencies
+
+The contract is an extinction of the ERC721 non-fungible token contract.
+We use the ERC721 contract as well as the Ownable contract by [Openzeppelin](https://www.openzeppelin.com/contracts) as our foundation.
 
 ## Structure :construction: 
 
@@ -49,5 +54,5 @@ import "openzeppelin-contracts/contracts/access/Ownable.sol";
 
 ## Functions explanation
 
-Authors have wrote documentation for each function of the smart-contract. The authors provides a NatSpec (Natural Language Specification) way of comments for each of the functions. You can read the documentation for the functions in the smart-contract [here](https://github.com/cetceeve/ItemBlocks/blob/main/contract/src/ItemBlocks.sol).
+We have written documentation for each function of the smart-contract. We provide a NatSpec (Natural Language Specification) way of commenting for each of the functions. You can read the documentation for the functions in the smart-contract [here](https://github.com/cetceeve/ItemBlocks/blob/main/contract/src/ItemBlocks.sol).
 
