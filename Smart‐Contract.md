@@ -4,7 +4,7 @@ On this page we will explain the `ItemBlocks` smart-contract. Give a brief revie
 
 ## Dependencies
 
-The contract is an extinction of the ERC721 non-fungible token contract.
+The contract is an extension of the ERC721 non-fungible token contract.
 We use the ERC721 contract as well as the Ownable contract by [Openzeppelin](https://www.openzeppelin.com/contracts) as our foundation.
 
 ## Structure :construction: 
